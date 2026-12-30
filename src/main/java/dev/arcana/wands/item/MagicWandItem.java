@@ -464,7 +464,7 @@ public class MagicWandItem extends Item {
                 if (ent instanceof LivingEntity target) {
                     target.hurt(magicSrc, def.baseDamage() * dmgMult);
                     target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 90, 3));
-                    target.addEffect(new MobEffectInstance(MobEffects.MINING_FATIGUE, 90, 2));
+                   target.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 90, 2));
                 }
             }
             case "solar_pillar" -> {
